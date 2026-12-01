@@ -27,6 +27,7 @@ configuração. Ficam no repositório só como registro e **podem ser ignorados*
 | Caminho | O que é |
 | :--- | :--- |
 | `relatorio.pdf` | Relatório final do projeto. |
+| `slides.pdf` | Slides da apresentação. |
 | `notebooks/Teste_34.ipynb` | **Notebook principal, com a configuração final.** |
 | `notebooks/Teste_XX.ipynb` | Testes intermediários, mantidos só como registro e dispensáveis. Cada um varia um hiperparâmetro em relação à base (`Teste_02`). |
 | `arquivos_complementares/Testes.xlsx` | Planilha com a configuração e o resultado de todos os testes. |
