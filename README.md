@@ -123,8 +123,8 @@ houver uma placa NVIDIA (CUDA).
 
 O projeto também pode ser executado no navegador, pelo Google Colab, sem instalar nada:
 
-**https://drive.google.com/file/d/17uCO3Xqoo__V5vAHtf1VTlZau4PJiE8L/view?usp=sharing**
+**https://colab.research.google.com/drive/17uCO3Xqoo__V5vAHtf1VTlZau4PJiE8L**
 
-Abra o link, escolha **Abrir com → Google Colaboratory** e use **Ambiente de execução → Executar
+Abra o link, que já leva direto ao notebook no Colab, e use **Ambiente de execução → Executar
 tudo**. Para ficar mais rápido, antes ative a GPU em **Ambiente de execução → Alterar o tipo de
 ambiente de execução → GPU T4**.
